@@ -404,12 +404,7 @@ return new Pair<>(iter, loader.getClassNames());
 
                 try (GradientCollector gc = manager.getEngine().newGradientCollector())
                 {
-                	// ---- DIAGNOSTIC 1: Do parameters have gradients enabled? ----
-                	for (int pi = 0; pi < net.params.size(); pi++) {
-                	    NDArray p = net.params.get(pi);
-                	    System.out.println("param[" + pi + "] shape=" + p.getShape()             	                    
-                	                       + " hasGradient=" + p.hasGradient());       // Use this instead
-                	}
+
                 	
                     NDArray logits = net.forward(X);
                     NDArray l = loss.evaluate(new NDList(Y), new NDList(logits)).mean();

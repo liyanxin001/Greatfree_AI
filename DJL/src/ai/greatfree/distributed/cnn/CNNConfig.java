@@ -59,7 +59,7 @@ public final class CNNConfig
     public final static int LEARNING_RATE  = 1;
 
     public final static String MAX_EPOCH   = "MAX_EPOCH";
-    public final static int    NUM_EPOCHS  = 500;
+    public final static int    NUM_EPOCHS  = 15;
 
     // (RNNConfig has NUM_PERIODS for text generation; CNN doesn't need it —
     //  you predict a single class per image, not a sequence.)
@@ -71,7 +71,7 @@ public final class CNNConfig
     public final static int ACCUMULATOR_NUM       = 3;   // was 2 for loss+count; now loss+correct+total
     public final static int THETA                 = 1;
     public final static int SQUARE                = 2;
-    public final static int LOCAL_AGGREGATION_TIME = 5;
+    public final static int LOCAL_AGGREGATION_TIME = 25;
     public final static int UPDATE_BATCH_SIZE     = 1;
 
     public final static double NO_NORM = -1d;
